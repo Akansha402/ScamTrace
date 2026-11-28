@@ -1,0 +1,12 @@
+# Dependencies & virtualenvs
+node_modules/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+frontend/dist/
+
+# Environment & local runtime data
+.env
+backend/data/*.json
